@@ -17,7 +17,7 @@ g++ -std=c++11 main.cpp -o main
 运行：
 ./main
 
-拓展源码单独编译：
+拓展源码编译：
 g++ -std=c++11 extend.cpp -o extend
 运行：
 ./extend
