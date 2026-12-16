@@ -18,9 +18,9 @@ g++ -std=c++11 main.cpp -o main
 ./main
 
 拓展源码单独编译：
-g++ -std=c++11 extension.cpp -o extension
+g++ -std=c++11 extend.cpp -o extend
 运行：
-./extension
+./extend
 
 ## 测试结果摘要
 
